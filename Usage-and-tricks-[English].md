@@ -1,4 +1,4 @@
-**This bot allows you to receive, store and send pandacoins on Telegram.**
+**This bot allows you to receive, store and send bitcoin cash on Telegram.**
 
 * [💰 Get started](#-get-started)
 * [💁 Tipping](#-tipping)
@@ -9,7 +9,7 @@
 
 Create a deposit address or ask a friend to send you some bits.
 Use `/deposit` or `/address` in private to know your own address on the bot.
-Then you can send funds to that address the same way as you usually transfer funds with your PandaBank.
+Then you can send funds to that address the same way as you usually transfer funds with your wallet.
 Use `/balance` in private to know how much Bitcoin Cash you have got in your account.
 
 ---
